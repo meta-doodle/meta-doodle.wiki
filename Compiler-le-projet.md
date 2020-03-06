@@ -2,6 +2,8 @@
 
 Le projet a été généré pour utiliser Gradle.
 
+Pas besoin d'avoir installé `Gradle` au prélable, il sera téléchargé via le wrapper et utilisé via `gradlew`.
+
 Pour utiliser le projet sous Eclipse, il est conseillé de de le compiler avant.
 Pour cela, ouvrir une console et se placer dans le dossier `Xtext`.
 
