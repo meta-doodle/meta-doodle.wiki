@@ -4,6 +4,8 @@ Le projet a été généré pour utiliser Gradle.
 
 Pas besoin d'avoir installé `Gradle` au prélable, il sera téléchargé via le wrapper et utilisé via `gradlew`.
 
+Vous avez besoin du plugin Eclipse `Buildship Gradle Integration 3.0` qui est normalement installé de base avec `Eclipse IDE for Java Developers`.
+
 Pour utiliser le projet sous Eclipse, il est conseillé de de le compiler avant.
 Pour cela, ouvrir une console et se placer dans le dossier `Xtext`.
 
