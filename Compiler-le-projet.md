@@ -9,7 +9,7 @@ Je conseille d'utiliser `gradlew`.
 
 Dans la console taper la commande suivante :
 
-**Sur Windows**
+**Sur Windows** (powershell)
 
     .\gradlew.bat build
 
