@@ -6,7 +6,7 @@ Pas besoin d'avoir installé `Gradle` au préalable, il sera téléchargé via l
 
 Vous avez besoin du plugin Eclipse `Buildship Gradle Integration 3.0` qui est normalement installé de base avec `Eclipse IDE for Java Developers`.
 
-Avoir la version 11 de Java est impératif.
+Avoir la version 11 de Java est impératif (JAVA_HOME doit être sur la version 11).
 
 Pour utiliser le projet sous Eclipse, il est conseillé de le compiler avant.
 Pour cela, ouvrir une console et se placer dans le dossier `Xtext`.
