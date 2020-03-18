@@ -2,11 +2,13 @@
 
 Le projet a été généré pour utiliser Gradle.
 
-Pas besoin d'avoir installé `Gradle` au prélable, il sera téléchargé via le wrapper et utilisé via `gradlew`.
+Pas besoin d'avoir installé `Gradle` au préalable, il sera téléchargé via le wrapper et utilisé via `gradlew`.
 
 Vous avez besoin du plugin Eclipse `Buildship Gradle Integration 3.0` qui est normalement installé de base avec `Eclipse IDE for Java Developers`.
 
-Pour utiliser le projet sous Eclipse, il est conseillé de de le compiler avant.
+Avoir la version 11 de Java est impératif.
+
+Pour utiliser le projet sous Eclipse, il est conseillé de le compiler avant.
 Pour cela, ouvrir une console et se placer dans le dossier `Xtext`.
 
 Je conseille d'utiliser `gradlew`.
@@ -36,6 +38,10 @@ Il y aura alors 4 projets importés sur Eclipse.
     org.xtext.metadoodle.tests
     Xtext
 
+Maintenant que ces 4 projets sont importés, il va falloir importer les projets `ui`. Ils ne sont pas encore compatibles avec Gradle donc pour ce faire : `File -> Import... -> General -> Projets from Folder or Archive -> Directory -> "PROJET UI"` et cliquez sur `Finish`.
+
+Faites l'opération pour `org.xtext.metadoodle.ui`et `org.xtext.metadoodle.ui.tests`.
+
 # Mettre à jour les projets sur Eclipse
 
 Si vous mettez à jour le code (langage ou autre), il est préférable de faire `build` via `gradlew` et ensuite rafraîchir les projets sur Eclipse.
@@ -47,3 +53,10 @@ Pour rafraîchir correctement les projets sur Eclipse après un `build` :
 Et ensuite
 
     Clique droit sur le projet -> Gradle -> Refresh Gradle Project
+
+# Utiliser le plugin lié au langage
+
+Si vous voulez tester le plugin (auto-complétion, ...), allez dans `Run -> Run Configurations... -> Eclipse Application -> Launch Runtime Eclipse` et cliquez sur `Run`.
+
+Une nouvelle fenêtre Eclipse va alors s'ouvrir.
+Créez un nouveau projet Java et y créer un nouveau fichier (clique droit sur `src` et `New -> File`) avec l'extension `.mdl`, par exemple `test.mdl`. Là, Eclipse va vous demander de changer en projet Xtext, lui dire oui.
