@@ -4,7 +4,7 @@
 
 Code utilisé pour la génération : 
 
-@startuml
+```@startuml
 Workflow o-down-> Step : - steps : List<Step>
 
 Step o-down-> UserInput : - ui : UserInput
@@ -65,3 +65,4 @@ class Synchro{
     - percentageCompletion : Int
 }
 @enduml
+```
