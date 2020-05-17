@@ -56,6 +56,8 @@ Et ensuite
 
 # Utiliser le plugin lié au langage
 
+Avant de pouvoir tester le langage, il vous faut générer les classes Java associé a ce langage. Pour cela, il faut clic droit sur le fichier contenant la grammaire du langage d'extension ``.xtext`` dans le package ``org.xtext.metadoodle.src``, et lancer ``Generate Xtext Artifacts``. ALternativement, vous pouvez lancer le fichier ``GenerateMDL.mwe2``.
+
 Si vous voulez tester le plugin (auto-complétion, ...), allez dans `Run -> Run Configurations... -> Eclipse Application -> Launch Runtime Eclipse` et cliquez sur `Run`.
 
 Une nouvelle fenêtre Eclipse va alors s'ouvrir.
